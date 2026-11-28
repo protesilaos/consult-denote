@@ -256,30 +256,19 @@ FILE has the same meaning as in `denote-org-outline-prompt'."
 
 ;;;; Commands
 
-(defun consult-denote-directory-maybe-prompt ()
-  "Return variable `denote-directory' if one, else prompt for one."
-  (if (denote-has-single-denote-directory-p)
-      denote-directory
-    (completing-read
-     "`denote-directory' is a list; select a directory: "
-     (denote-get-completion-table (denote-directories) '(category . file))
-     nil t)))
-
 ;;;###autoload
 (defun consult-denote-grep ()
   "Call `consult-denote-grep-command' in the variable `denote-directory'."
   (declare (interactive-only t))
   (interactive)
-  (when-let* ((directory (consult-denote-directory-maybe-prompt)))
-    (funcall-interactively consult-denote-grep-command directory)))
+  (funcall-interactively consult-denote-grep-command (denote-directories)))
 
 ;;;###autoload
 (defun consult-denote-find ()
   "Call `consult-denote-find-command' in the variable `denote-directory'."
   (declare (interactive-only t))
   (interactive)
-  (when-let* ((directory (consult-denote-directory-maybe-prompt)))
-    (funcall-interactively consult-denote-find-command directory)))
+  (funcall-interactively consult-denote-find-command (denote-directories)))
 
 (consult-customize consult-denote-find :sort t :state (consult--file-preview))
 
