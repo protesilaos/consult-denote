@@ -33,7 +33,6 @@ Current development target is {{{development-version}}}.
 
 + Package name (GNU ELPA): ~consult-denote~
 + Official manual: <https://protesilaos.com/emacs/consult-denote>
-+ Change log: <https://protesilaos.com/emacs/consult-denote-changelog>
 + Git repository: <https://github.com/protesilaos/consult-denote>
 + Backronym: Consult-Orchestrated Navigation and Selection of
   Unambiguous Targets...denote.
@@ -175,7 +174,8 @@ matters.
 
 + Contributions, ideas, and/or user feedback :: Alan Schmitt, Damien
   Cassou, Gianluca Della Vedova, Jeff Valk, Joost Kremers, Kai von
-  Fintel, Peter Prevos, Samuel Flint, gitrh95, hapst3r, johkneisl.
+  Fintel, Peter Prevos, Samuel Flint, andsy10, gitrh95, hapst3r,
+  johkneisl.
 
 * COPYING
 :PROPERTIES:
